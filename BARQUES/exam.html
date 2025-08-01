@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Prep - BARQUES</title>
+  <link rel="stylesheet" href="exam-style.css">
+  <script defer src="script.js"></script>
+  <script src="jspdf.umd.min.js"></script>
+</head>
+<body class="exam">
+
+
+    
+  <script src="upload.js"></script>
+  <div class="exam-wrapper">
+    <header class="exam-header">
+      <div class="exam-header-left">
+        <span style="font-size:1.3rem;font-weight:700;">◆ Exam Prep</span>
+      </div>
+      <div class="exam-header-profile">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <label for="uploadQuestionsInput" style="font-weight:600;font-size:0.98rem;margin-bottom:0;">Upload Questions:</label>
+          <input type="file" id="uploadQuestionsInput" accept=".txt" style="padding:2px 4px;font-size:0.98rem;width:auto;">
+        </div>
+      </div>
+    </header>
+    <div id="examStartScreen" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:400px;">
+      <h2 style="font-size:2rem;font-weight:800;margin-bottom:18px;">Ready to Start Your Exam?</h2>
+      <button id="startExamBtn" class="btn btn-primary" style="font-size:1.2rem;padding:16px 48px;border-radius:10px;">Start Exam</button>
+    </div>
+    <div class="exam-main" id="examMain" style="display:none;">
+      <aside class="exam-sidebar">
+        <ul id="questionNavigator" class="exam-nav-list"></ul>
+        <div id="paletteGrid" style="margin-top:24px;"></div>
+      </aside>
+      <main class="exam-content">
+
+        <div style="display:flex;justify-content:flex-end;margin-bottom:12px;">
+          <span id="timer" style="font-size:1.2rem;font-weight:700;color:#2563eb;"></span>
+        </div>
+        <div class="exam-question-title">Question 1</div>
+        <div class="exam-question-desc">
+          Analyze the legal implications of the following scenario:<br>
+          A contract between Olivia and Noah stipulates that Olivia will sell her vintage car to Noah for $5,000. Noah transfers the $5,000 to Olivia, but Olivia subsequently refuses to deliver the car. What legal recourse is available to Noah?
+        </div>
+        <div id="answersContainer"></div>
+        <textarea class="exam-essay-box" id="essayBox" placeholder="Type your essay here..." style="min-height:220px;"></textarea>
+        <div class="exam-nav-btns">
+          <button class="btn" id="prevBtn">Previous</button>
+          <button class="btn btn-primary" id="nextBtn">Next</button>
+          <button class="btn btn-success" id="submitAnswersBtn" style="margin-left:12px;background:#22c55e;color:#fff;">Submit</button>
+
+        </div>
+      </main>
+    </div>
+  </div>
+  <!-- Removed stray inline JavaScript. Logic moved to script.js. -->
+
+  
+</body>
+</html>
